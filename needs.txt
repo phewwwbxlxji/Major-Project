@@ -1,0 +1,3 @@
+pip install deepface opencv-python
+
+pip install tf-keras
